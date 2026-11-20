@@ -18,12 +18,12 @@
 
 package de.varoplugin.varo.enchantment;
 
-import java.util.List;
+import java.util.Map;
 
 public class NopEnchantmentBlocker implements EnchantmentBlocker {
 
     @Override
-    public void update(List<String> blocked) {
+    public void update(Map<String, Integer> blocked) {
         // nop
     }
 }
